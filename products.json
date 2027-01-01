@@ -12,5 +12,29 @@
     "dailyCode": "2027-001",
     "status": "PUBLISHED",
     "publishedAt": "2027-01-01T11:56:56.565Z"
+  },
+  {
+    "id": "id-2027-002",
+    "title": "Cara Membangun Passive Income untuk Pemula",
+    "shortDescription": "Apakah Anda seorang karyawan, freelancer, atau pelaku usaha kecil yang mendambakan kebebasan finansial tanpa terjebak dalam ilusi cepat kaya? Ebook ini hadir untuk meluruskan pemahaman Anda tentang cara kerja aset...",
+    "description": "Apakah Anda seorang karyawan, freelancer, atau pelaku usaha kecil yang mendambakan kebebasan finansial tanpa terjebak dalam ilusi cepat kaya? Ebook ini hadir untuk meluruskan pemahaman Anda tentang cara kerja aset digital yang membutuhkan proses, tenaga, serta strategi pemeliharaan yang terukur sejak hari pertama.\n\nAnda akan diajak membedah perbedaan mendalam antara passive income murni dan semi-passive, lengkap dengan perhitungan biaya awal, mitigasi risiko, hingga simulasi arus kas yang realistis tanpa asumsi yang muluk-muluk. Panduan ini dirancang khusus agar Anda dapat membangun sumber pendapatan tambahan secara bertahap dan berkelanjutan.\n\nMulai perjalanan finansial Anda dengan fondasi yang benar dan teruji di dunia nyata. Dapatkan panduan lengkapnya sekarang dan mulailah merancang masa depan finansial yang lebih mandiri melalui kepemilikan aset yang produktif.",
+    "category": "Ebook Digital",
+    "features": [
+      "Membongkar Mitos Passive Income Sebenarnya",
+      "Perbedaan Krusial Passive vs Semi-Passive",
+      "Analisis Biaya Awal dan Kebutuhan Modal",
+      "Manajemen Risiko dan Realitas Lapangan",
+      "Membangun Aset Digital Berkelanjutan",
+      "Strategi Monetisasi Melalui Afiliasi",
+      "Sistem Royalti dan Hak Kekayaan Intelektual",
+      "Simulasi Arus Kas dan Proyeksi Masuk Akal",
+      "Langkah Bertahap Memulai Bagi Pemula"
+    ],
+    "cover": "assets/covers/id-2027-002.png",
+    "currency": "IDR",
+    "language": "ID",
+    "dailyCode": "2027-002",
+    "status": "PUBLISHED",
+    "publishedAt": "2027-01-01T20:37:02.796Z"
   }
 ]
